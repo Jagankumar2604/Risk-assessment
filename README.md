@@ -114,7 +114,8 @@ A common secure configuration is **Bucket owner enforced**, which means:
 
 **Security Purpose:** Logging helps investigate suspicious or unauthorized access to the bucket.
 
- **Screenshot:** <img width="1917" height="872" alt="Screenshot 2026-12-02 085151" src="https://github.com/user-attachments/assets/a3b7f8ee-97ac-4729-ba08-761a40c77e24" />
+ **Screenshot:** <img width="1917" height="865" alt="Screenshot 2026-12-02 085334" src="https://github.com/user-attachments/assets/09654325-1ada-4679-b732-fb4af167153b" />
+
 
 
 ## RESULT

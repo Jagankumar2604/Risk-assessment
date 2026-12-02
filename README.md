@@ -90,7 +90,8 @@ Possible configurations include:
 
  **Note:** A missing bucket policy is **not automatically a vulnerability**. Access may be controlled through IAM and other AWS security mechanisms.
 
- **Screenshot:** <img width="1917" height="866" alt="Screenshot 2026-12-02 085051" src="https://github.com/user-attachments/assets/e7ee7011-5b5e-4179-b594-25a2ba48729c" />
+ **Screenshot:** <img width="1917" height="872" alt="Screenshot 2026-12-02 085151" src="https://github.com/user-attachments/assets/fad2b4de-09fb-408c-a601-ca3dd8b483a0" />
+
 
 
 ### Step 7: Check Object Ownership and ACL
@@ -113,7 +114,8 @@ A common secure configuration is **Bucket owner enforced**, which means:
 
 **Security Purpose:** Logging helps investigate suspicious or unauthorized access to the bucket.
 
- **Screenshot:** <img width="1917" height="872" alt="Screenshot 2026-12-02 085258" src="https://github.com/user-attachments/assets/6b0acd5d-b6fd-42a8-a5c9-84c02e37abef" />
+ **Screenshot:** <img width="1917" height="872" alt="Screenshot 2026-12-02 085151" src="https://github.com/user-attachments/assets/a3b7f8ee-97ac-4729-ba08-761a40c77e24" />
+
 
 ## RESULT
 The storage assets in AWS S3 and Microsoft Azure Blob Storage were identified and analyzed. Various security configurations, vulnerabilities, threats, likelihood, and impacts were evaluated. Risk scores were calculated using the $\text{Likelihood} \times \text{Impact}$ method, and appropriate security mitigation measures were recommended.

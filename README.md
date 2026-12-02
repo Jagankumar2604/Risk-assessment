@@ -33,9 +33,9 @@ To identify storage assets in **AWS S3** and **Microsoft Azure Blob Storage**, i
 1. Click **Buckets**.
 2. Select the S3 bucket created in the previous experiment.
 3. Record:
-   * Bucket name: `[Enter Bucket Name]`
-   * AWS Region: `[Enter AWS Region]`
-   * Number/type of objects: `[Enter Number/Type of Objects]`
+   * Bucket name
+   * AWS Region 
+   * Number/type of objects 
 
  **Screenshot:** <img width="1917" height="980" alt="Screenshot 2026-12-02 084655" src="https://github.com/user-attachments/assets/87aea83e-34ff-45f6-bee0-b1ed645be743" />
 
@@ -68,7 +68,7 @@ To identify storage assets in **AWS S3** and **Microsoft Azure Blob Storage**, i
 ### Step 5: Check Default Encryption
 1. Stay in the **Properties** tab.
 2. Locate **Default encryption**.
-3. Record the encryption type: `[Enter Encryption Type]`
+3. Record the encryption type: 
 
 Possible configurations include:
 * `SSE-S3`
